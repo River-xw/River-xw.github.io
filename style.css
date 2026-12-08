@@ -38,7 +38,7 @@ h1 { font: normal clamp(2rem, 5vw, 2.7rem)/1.08 var(--serif); letter-spacing: -.
 .bio-copy p + p { margin-top: .5rem; }
 .portrait {
   display: block;
-  align-self: start;
+  align-self: center;
   width: 100%;
   height: auto;
   border-radius: .25rem;
